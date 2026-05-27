@@ -1,0 +1,20 @@
+{
+  "name": "Roger Thisdell — Existential Liberation & Phenomenology",
+  "short_name": "Roger Thisdell",
+  "description": "Progressive Web App for private coaching, meditative workouts, and phenomenological essays.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#121210",
+  "theme_color": "#121210",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "categories": ["education", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

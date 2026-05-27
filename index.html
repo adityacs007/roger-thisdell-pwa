@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Roger Thisdell — Existential Liberation & Phenomenology</title>
+  
+  <!-- SEO & Description -->
+  <meta name="description" content="Explore consciousness with Roger Thisdell, philosophy graduate and phenomenologist. Direct 1-on-1 tutoring, advanced meditative workouts, and essays on centrelessness.">
+  <meta name="keywords" content="Roger Thisdell, meditation teacher, phenomenology, consciousness, Qualia Research Institute, MCTB 4th Path, nonduality, Zen, Jhana, Vipassana, booking tutoring, Patreon meditations">
+  <meta name="author" content="Roger Thisdell">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Roger Thisdell — Existential Liberation & Phenomenology">
+  <meta property="og:description" content="Explore consciousness with Roger Thisdell. Direct 1-on-1 tutoring, advanced meditative workouts, and essays on centrelessness.">
+  <meta property="og:type" content="website">
+  
+  <!-- PWA & Mobile Web App Capable -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Roger Thisdell">
+  <meta name="theme-color" content="#121210">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="app-container">
+    
+    <!-- DESKTOP TOP NAVBAR -->
+    <header class="navbar">
+      <div class="nav-logo" onclick="navigateTo('home')">
+        <svg class="nav-logo-icon" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          <path d="M2 12h20"></path>
+        </svg>
+        <span class="nav-logo-text">ROGER THISDELL</span>
+      </div>
+      
+      <nav>
+        <ul class="nav-links">
+          <li class="nav-link active" data-target="home" onclick="navigateTo('home')">Home</li>
+          <li class="nav-link" data-target="about" onclick="navigateTo('about')">About</li>
+          <li class="nav-link" data-target="tutoring" onclick="navigateTo('tutoring')">Tutoring</li>
+          <li class="nav-link" data-target="meditations" onclick="navigateTo('meditations')">Meditations</li>
+          <li class="nav-link" data-target="articles" onclick="navigateTo('articles')">Articles</li>
+          <li class="nav-link" data-target="media" onclick="navigateTo('media')">Media</li>
+          <li class="nav-link" data-target="contact" onclick="navigateTo('contact')">Contact</li>
+          <li class="nav-link" data-target="support" onclick="navigateTo('support')">Support</li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <button id="install-pwa-btn" class="install-btn" style="display: none;" title="Install App">
+          <svg viewBox="0 0 24 24">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </button>
+        <button id="theme-toggle" class="theme-toggle-btn" title="Toggle Theme">
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" style="display: none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="theme-icon-moon" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    
+    <!-- MOBILE BOTTOM NAVIGATION (PWA OPTIMIZED) -->
+    <nav class="mobile-nav">
+      <div class="mobile-nav-item active" data-target="home" onclick="navigateTo('home')">
+        <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        <span>Home</span>
+      </div>
+      <div class="mobile-nav-item" data-target="tutoring" onclick="navigateTo('tutoring')">
+        <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        <span>Coaching</span>
+      </div>
+      <div class="mobile-nav-item" data-target="meditations" onclick="navigateTo('meditations')">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+        <span>Timer</span>
+      </div>
+      <div class="mobile-nav-item" data-target="articles" onclick="navigateTo('articles')">
+        <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+        <span>Essays</span>
+      </div>
+      <div class="mobile-nav-item" data-target="contact" onclick="navigateTo('contact')">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+        <span>Contact</span>
+      </div>
+    </nav>
+
+    <!-- MAIN APP CONTAINER -->
+    <main>
+      
+      <!-- ==================== HOME VIEW ==================== -->
+      <section class="view active-view" id="view-home">
+        
+        <!-- HERO -->
+        <div class="hero">
+          <div class="hero-content">
+            <span class="hero-tag">Phenomenology & Contemplative Science</span>
+            <h1 class="hero-title">Understanding Mind. Dissolving Suffering.</h1>
+            <p class="hero-subtitle">
+              Hey there, I'm Roger. I'm a philosophy graduate and phenomenologist turned meditation teacher. 
+              My work is about helping others deconstruct the nature of mind to achieve existential freedom.
+            </p>
+            <div class="hero-buttons">
+              <button class="btn btn-primary" onclick="navigateTo('tutoring')">Book a Session</button>
+              <button class="btn btn-secondary" onclick="navigateTo('meditations')">Practice Timer</button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-visual-inner">
+              <svg class="zen-graphic" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="40"></circle>
+                <circle cx="50" cy="50" r="25" stroke-dasharray="4,4"></circle>
+                <circle cx="50" cy="50" r="10"></circle>
+              </svg>
+            </div>
+          </div>
+        </div>
+        
+        <!-- QRI ENDORSEMENT BANNER -->
+        <div class="endorsement-card">
+          <p class="endorsement-quote">
+            Roger Thisdell is a world-class phenomenologist, meditation teacher and philosophy graduate with a unique experiential perspective on consciousness. Having achieved the MCTB 4th Path and overcome deeply ingrained suffering, he is dedicated to helping others find lasting peace and well-being. Notably, Roger possesses a remarkable ability to distill intricate phenomenal concepts into more comprehensible forms, greatly accelerating the learning process for those pursuing advanced phenomenological and meditative practices.
+          </p>
+          <div class="endorsement-author">
+            <span class="author-name">Qualia Research Institute</span>
+            <span class="author-title">Board of Advisors Endorsement</span>
+          </div>
+        </div>
+        
+        <!-- DUAL PATHWAYS -->
+        <div class="dual-pathways">
+          <div class="pathway-card">
+            <svg class="pathway-icon" viewBox="0 0 24 24">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <h2 class="pathway-title">1-on-1 Private Tutoring</h2>
+            <p class="pathway-description">
+              Get highly tailored, direct phenomenological guidance. We bypass standard dogma to map your practice, 
+              diagnose roadblocks, and give you concrete daily practices to unlock real insights.
+            </p>
+            <button class="btn btn-primary" onclick="navigateTo('tutoring')">Learn About Tutoring</button>
+          </div>
+          
+          <div class="pathway-card">
+            <svg class="pathway-icon" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <h2 class="pathway-title">Meditative Workouts</h2>
+            <p class="pathway-description">
+              Join Roger's Patreon community for weekly live meditations and online group sessions. 
+              Explore 15 distinct collections of highly structured, effortful cognitive drills.
+            </p>
+            <button class="btn btn-sage" onclick="window.open('https://www.patreon.com/rogerthis', '_blank')">Explore Patreon</button>
+          </div>
+        </div>
+        
+        <!-- PHILOSOPHY SPOTLIGHT -->
+        <div class="philosophy-strip">
+          <div class="philosophy-label">
+            The <span>No Guru</span> Policy.
+          </div>
+          <div class="philosophy-text">
+            <p>
+              I do not operate in a hierarchy. Pedestaling a teacher is a trap that leads to dependency. 
+              No human is infallible, and the relationship between student and teacher must be open to bilateral feedback. 
+              My objective is not to lead you, but to hand you the maps and tools so that you become your own authority on mind.
+            </p>
+          </div>
+        </div>
+        
+      </section>
+
+      <!-- ==================== ABOUT VIEW ==================== -->
+      <section class="view" id="view-about">
+        <div class="section-title-wrap">
+          <h1 class="section-title">The First-Person Perspective</h1>
+          <p class="section-subtitle">Bridging academic philosophy with direct baseline transformations of consciousness.</p>
+        </div>
+        
+        <div class="about-hero">
+          <div class="about-bio">
+            <p class="about-bio-highlight">
+              "I grew up with an extremely low baseline hedonic set point. After thousands of hours of introspective and meditative practice, my mind now operates as permanently centreless, boundaryless, and without the sense of a singly positioned watcher."
+            </p>
+            <p>
+              I graduated with a degree in Philosophy, focusing on phenomenology—the study of structures of consciousness as experienced from the first-person point of view. For me, philosophy was never just an academic exercise. It was a manual of possibilities.
+            </p>
+            <p>
+              By combining Theravadan insight meditation (eventually attaining MCTB 4th Path) with modern philosophical rigor, I was able to dismantle the core engines of suffering that ran my mind. Today, my teaching centers on providing clear, conceptual, and practical instructions without hiding behind cryptic mystical language.
+            </p>
+          </div>
+          <div class="about-photo-card">
+            <div class="about-photo-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <p class="about-photo-caption">Roger Thisdell — Phenomenologist</p>
+          </div>
+        </div>
+        
+        <div class="about-details-section">
+          <!-- RIGHT LIVELIHOOD VENN DIAGRAM -->
+          <div class="livelihood-box">
+            <h3 class="livelihood-title">Wise Action & Livelihood</h3>
+            <p class="livelihood-desc">
+              My work aligns with the minimization of collective sentient suffering. This structure maps action across four quadrants:
+            </p>
+            <div class="livelihood-diagram-wrap">
+              <svg class="livelihood-diagram" viewBox="0 0 200 200">
+                <!-- Self Circle -->
+                <circle cx="85" cy="85" r="45" stroke="var(--accent-color)" stroke-dasharray="2,2"></circle>
+                <!-- Whole Circle -->
+                <circle cx="115" cy="85" r="45" stroke="var(--sage-green)"></circle>
+                <!-- Short Term -->
+                <circle cx="85" cy="115" r="45" stroke="var(--text-muted)"></circle>
+                <!-- Long Term -->
+                <circle cx="115" cy="115" r="45" stroke="var(--text-secondary)"></circle>
+                
+                <text x="70" y="80" fill="var(--text-secondary)">Self</text>
+                <text x="130" y="80" fill="var(--text-secondary)">Whole</text>
+                <text x="65" y="130" fill="var(--text-muted)">Short</text>
+                <text x="135" y="130" fill="var(--text-secondary)">Long</text>
+                <text x="100" y="103" fill="var(--accent-color)" font-weight="bold">WISE</text>
+              </svg>
+            </div>
+            <p class="livelihood-desc">
+              True right livelihood sits at the intersection: What is good for myself, what is good for the whole, 
+              what helps in the short term, and what helps in the long term.
+            </p>
+          </div>
+          
+          <!-- AFFILIATIONS & ADVISORY ROLES -->
+          <div class="affiliations-box">
+            <h3 class="affiliations-title">Professional Affiliations</h3>
+            
+            <div class="affiliation-item">
+              <svg class="affiliation-icon" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="9" y1="3" x2="9" y2="21"></line>
+              </svg>
+              <div class="affiliation-info">
+                <h4>Qualia Research Institute (QRI)</h4>
+                <p>Member of the Board of Advisors. QRI is a non-profit dedicated to mapping the mathematical formalizations of consciousness to design systems that reduce suffering.</p>
+              </div>
+            </div>
+            
+            <div class="affiliation-item">
+              <svg class="affiliation-icon" viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+              <div class="affiliation-info">
+                <h4>Emergent Phenomenology Research Consortium</h4>
+                <p>Collaborating to bring rigorous scientific standards and psychiatric integration to advanced meditative and spiritual experiences.</p>
+              </div>
+            </div>
+            
+            <div class="affiliation-item">
+              <svg class="affiliation-icon" viewBox="0 0 24 24">
+                <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+              </svg>
+              <div class="affiliation-info">
+                <h4>Shawn — PhD Researcher, Monash University</h4>
+                <p>"Roger provides concepts, practical exercises, and frameworks that cut through the typical myopic, cryptic advice. His depth of knowledge makes him an invaluable guide."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TUTORING VIEW ==================== -->
+      <section class="view" id="view-tutoring">
+        <div class="section-title-wrap">
+          <h1 class="section-title">Private Tutoring</h1>
+          <p class="section-subtitle">Direct, tailored instruction mapped to your specific phenomenological landscape.</p>
+        </div>
+        
+        <div class="tutoring-grid">
+          <div class="tutoring-info">
+            <span class="tutoring-accent">Structure of Training</span>
+            <h2 class="tutoring-headline">Deconstruct, Formulate, Apply.</h2>
+            <p class="tutoring-body-text">
+              We do not treat meditation as a passive relaxation tool. It is an active engineering process. 
+              Before our first call, you will fill out a intake questionnaire mapping your meditation history, 
+              philosophical positions, and exact obstacles. From there, we focus on three main pillars:
+            </p>
+            
+            <div class="pillars-list">
+              <div class="pillar-item">
+                <span class="pillar-num">01</span>
+                <div class="pillar-detail">
+                  <h4>The Map is not the Territory</h4>
+                  <p>We review where you sit on maps of insight (like Theravada insight stages or nondual shifts). We ensure you understand the concepts so you don't get trapped in intellectual loops, but focus entirely on what is experienced.</p>
+                </div>
+              </div>
+              
+              <div class="pillar-item">
+                <span class="pillar-num">02</span>
+                <div class="pillar-detail">
+                  <h4>Custom Micro-Techniques</h4>
+                  <p>Instead of giving you a generic 'sit and watch your breath' instruction, we look at the precise mechanics of your sensory events (frequencies, locations, binding errors) and adjust the drills dynamically.</p>
+                </div>
+              </div>
+              
+              <div class="pillar-item">
+                <span class="pillar-num">03</span>
+                <div class="pillar-detail">
+                  <h4>Concrete Homework</h4>
+                  <p>Every session finishes with 2 or 3 highly specific exercises to run during the week. We treat these as experiments with clear variables, and you log the findings for our next session.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- BOOKING INTERACTIVE WIDGET -->
+          <div class="booking-panel">
+            <span class="booking-badge">1-on-1 Sessions</span>
+            <h3 class="booking-title">Tutoring & Consultation</h3>
+            <p class="booking-price-info">
+              Sliding Scale: <strong>£40 - £80</strong> / hour
+            </p>
+            
+            <ul class="booking-bullets">
+              <li>
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Free 30-minute introductory call
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                1-hour deep-dive via video link
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Custom worksheets & homework
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Income-adjusted slots available
+              </li>
+            </ul>
+            
+            <button class="btn btn-primary booking-cta-btn" onclick="window.open('https://www.tidycal.com/rogerthis', '_blank')">Book Session via TidyCal</button>
+            <p class="booking-disclaimer">Not therapy. Meditation can be psychologically challenging. Please consult a doctor if you have clinical mental health concerns.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MEDITATIONS VIEW ==================== -->
+      <section class="view" id="view-meditations">
+        <div class="section-title-wrap">
+          <h1 class="section-title">Meditations & Training</h1>
+          <p class="section-subtitle">A collection of structured drills and tools designed for high-resolution cognitive training.</p>
+        </div>
+        
+        <!-- TIMER COMPANION (PWA FEATURE) -->
+        <div class="meditation-timer-container">
+          <div class="timer-circle-wrap">
+            <svg class="timer-svg">
+              <circle class="timer-track" cx="125" cy="125" r="115"></circle>
+              <circle class="timer-progress" id="timer-ring-progress" cx="125" cy="125" r="115"></circle>
+            </svg>
+            <div class="timer-breath-indicator" id="breath-indicator">
+              <div class="timer-display" id="time-left">20:00</div>
+              <div class="timer-label" id="breath-label">Settle Mind</div>
+            </div>
+          </div>
+          
+          <div class="timer-controls">
+            <button class="timer-btn" id="timer-reset-btn" title="Reset Timer">
+              <svg viewBox="0 0 24 24">
+                <path d="M2.5 2v6h6M21.5 22v-6h-6"></path>
+                <path d="M22 11.5A10 10 0 0 0 9.5 2.8L2.5 8M2 12.5a10 10 0 0 0 12.5 8.7l7-5.2"></path>
+              </svg>
+            </button>
+            <button class="timer-btn btn-play" id="timer-play-btn" title="Start Timer">
+              <svg id="play-icon" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+              <svg id="pause-icon" viewBox="0 0 24 24" style="display: none;"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+            </button>
+            <button class="timer-btn" id="timer-chime-btn" title="Test Chime Sound">
+              <svg viewBox="0 0 24 24">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+            </button>
+          </div>
+          
+          <div class="timer-settings">
+            <div class="setting-group">
+              <label class="setting-label" for="duration-select">Duration</label>
+              <select class="setting-select" id="duration-select">
+                <option value="5">5 Minutes</option>
+                <option value="10">10 Minutes</option>
+                <option value="15">15 Minutes</option>
+                <option value="20" selected>20 Minutes</option>
+                <option value="30">30 Minutes</option>
+                <option value="45">45 Minutes</option>
+                <option value="60">60 Minutes</option>
+              </select>
+            </div>
+            
+            <div class="setting-group">
+              <label class="setting-label" for="breath-pacer-select">Breathing Guide</label>
+              <select class="setting-select" id="breath-pacer-select">
+                <option value="none">Off (No Visual Guide)</option>
+                <option value="4-4" selected>Equal (4s In / 4s Out)</option>
+                <option value="4-7-8">Relaxing (4s In / 7s Hold / 8s Out)</option>
+                <option value="5-5">Deep (5s In / 5s Out)</option>
+              </select>
+            </div>
+            
+            <div class="setting-group">
+              <label class="setting-label" for="bell-interval-select">Interval Chime</label>
+              <select class="setting-select" id="bell-interval-select">
+                <option value="0" selected>Off (Only Start/End)</option>
+                <option value="1">Every 1 Min</option>
+                <option value="3">Every 3 Mins</option>
+                <option value="5">Every 5 Mins</option>
+                <option value="10">Every 10 Mins</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        
+        <!-- MEDITATIVE WORKOUTS & PATREON COLLECTION -->
+        <div class="meditations-workouts-intro">
+          <h2 class="workouts-intro-title">
+            The <span>Meditative Workouts</span> Framework.
+          </h2>
+          <div class="workouts-intro-text">
+            <p>
+              I challenge the narrative that meditation is only about sitting quietly. To make progress, we must treat it as a workout. 
+              Just as you train different muscle groups, you must train specific cognitive faculties—such as mental agility, 
+              focus capacity, sensory deconstruction, and equanimity. My Patreon collections are divided into 15 specific training modules.
+            </p>
+          </div>
+        </div>
+        
+        <div class="collections-title-wrap">
+          <h2 style="text-align: center; font-size: 2rem;">The 15 Training Collections</h2>
+          <p style="text-align: center; color: var(--text-secondary); max-width: 600px; margin: 8px auto 0; font-weight: 300;">
+            Available weekly via the Patreon community, mapped with guided meditations.
+          </p>
+        </div>
+        
+        <div class="collections-grid">
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <h4 class="collection-card-name">Noting</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <h4 class="collection-card-name">Concentration</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+            <h4 class="collection-card-name">Self-Inquiry</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <h4 class="collection-card-name">Vipassana</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+            <h4 class="collection-card-name">Loving Kindness</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+            <h4 class="collection-card-name">Equanimity</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <h4 class="collection-card-name">No Mind</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20"></path></svg>
+            <h4 class="collection-card-name">Non-Dual</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <h4 class="collection-card-name">Gratitude</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            <h4 class="collection-card-name">Contemplation</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path></svg>
+            <h4 class="collection-card-name">Cleaning Up</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2z"></path></svg>
+            <h4 class="collection-card-name">Emotions</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            <h4 class="collection-card-name">Thoughts</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+            <h4 class="collection-card-name">Mindfulness</h4>
+          </div>
+          <div class="collection-card">
+            <svg class="collection-card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle></svg>
+            <h4 class="collection-card-name">Do Nothing</h4>
+          </div>
+        </div>
+        
+        <div style="text-align: center;">
+          <button class="btn btn-primary" onclick="window.open('https://www.patreon.com/rogerthis', '_blank')">Join Patreon Community</button>
+        </div>
+      </section>
+
+      <!-- ==================== ARTICLES VIEW ==================== -->
+      <section class="view" id="view-articles">
+        <div class="section-title-wrap">
+          <h1 class="section-title">Written Work & Inquiry</h1>
+          <p class="section-subtitle">Essays, guides, and poetry exploring structural phenomenology and consciousness.</p>
+        </div>
+        
+        <div class="articles-header">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="article-search" class="search-input" placeholder="Search essays by title or concept...">
+          </div>
+          
+          <ul class="filter-pills" id="article-filters">
+            <li class="filter-pill active" data-filter="all">All</li>
+            <li class="filter-pill" data-filter="Insight">Insight</li>
+            <li class="filter-pill" data-filter="Philosophy">Philosophy</li>
+            <li class="filter-pill" data-filter="Practice">Practice</li>
+            <li class="filter-pill" data-filter="Poetry">Poetry</li>
+          </ul>
+        </div>
+        
+        <div class="articles-grid" id="articles-list-container">
+          <!-- Dynamically populated by JS -->
+        </div>
+      </section>
+
+      <!-- ==================== MEDIA VIEW ==================== -->
+      <section class="view" id="view-media">
+        <div class="section-title-wrap">
+          <h1 class="section-title">Media & Conversations</h1>
+          <p class="section-subtitle">Video lectures, guided meditations, and interviews on metamodern spirituality and phenomenology.</p>
+        </div>
+        
+        <div class="media-tabs">
+          <button class="media-tab active" data-tab="all" onclick="filterMedia('all')">All Content</button>
+          <button class="media-tab" data-tab="lectures" onclick="filterMedia('lectures')">Videos & Lectures</button>
+          <button class="media-tab" data-tab="appearances" onclick="filterMedia('appearances')">Guest Appearances</button>
+        </div>
+        
+        <div class="media-grid" id="media-grid-container">
+          <!-- MEDIA ITEM 1 -->
+          <div class="media-card" data-type="lectures">
+            <div class="media-thumbnail-wrap" onclick="playVideo('d7nC1xP12QY')">
+              <!-- Inline Play Icon -->
+              <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="media-card-content">
+              <div class="media-card-meta">
+                <span class="media-card-type">Lecture</span>
+                <span>41 mins</span>
+              </div>
+              <h3 class="media-card-title">How to Develop a Flexible Mind</h3>
+              <p class="media-card-desc">Roger explores methods for fostering mental agility, leading to internal harmony and greater phenomenological liberation.</p>
+              <a href="#" class="media-card-link" onclick="playVideo('d7nC1xP12QY')">
+                Watch Lecture
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- MEDIA ITEM 2 -->
+          <div class="media-card" data-type="lectures">
+            <div class="media-thumbnail-wrap" onclick="playVideo('OqI8h9k614Q')">
+              <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="media-card-content">
+              <div class="media-card-meta">
+                <span class="media-card-type">Insight</span>
+                <span>33 mins</span>
+              </div>
+              <h3 class="media-card-title">Qualia of the Stages of Insight</h3>
+              <p class="media-card-desc">An examination of the distinct experiential qualities mapping the Theravada stages of insight, comparing them to seasons of life.</p>
+              <a href="#" class="media-card-link" onclick="playVideo('OqI8h9k614Q')">
+                Watch Insight Video
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- MEDIA ITEM 3 -->
+          <div class="media-card" data-type="appearances">
+            <div class="media-thumbnail-wrap" onclick="playVideo('k3bFmN2XoZ4')">
+              <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="media-card-content">
+              <div class="media-card-meta">
+                <span class="media-card-type">Interview</span>
+                <span>1h 16m</span>
+              </div>
+              <h3 class="media-card-title">The Phenomenology of No Self</h3>
+              <p class="media-card-desc">Roger joins Brendan Graham Dempsey on Metamodern Spirituality to talk Jhana, cessations, and the metaphor of the spider and the web.</p>
+              <a href="#" class="media-card-link" onclick="playVideo('k3bFmN2XoZ4')">
+                Watch Interview
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- MEDIA ITEM 4 -->
+          <div class="media-card" data-type="appearances">
+            <div class="media-thumbnail-wrap" onclick="playVideo('p1rVf2f99Q4')">
+              <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="media-card-content">
+              <div class="media-card-meta">
+                <span class="media-card-type">Dialogue</span>
+                <span>1h 16m</span>
+              </div>
+              <h3 class="media-card-title">Meditation Coaching Call (Demo)</h3>
+              <p class="media-card-desc">An uncut recording of a live, practical meditation consultation demonstrating Roger's structured, feedback-based teaching style.</p>
+              <a href="#" class="media-card-link" onclick="playVideo('p1rVf2f99Q4')">
+                Watch Session
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- MEDIA ITEM 5 -->
+          <div class="media-card" data-type="lectures">
+            <div class="media-thumbnail-wrap" onclick="playVideo('a1f9e9HqP6I')">
+              <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="media-card-content">
+              <div class="media-card-meta">
+                <span class="media-card-type">Practice</span>
+                <span>15 mins</span>
+              </div>
+              <h3 class="media-card-title">What is a Good 'Goal' to Aim For?</h3>
+              <p class="media-card-desc">Deconstructing spiritual ambition. How to balance goal-oriented practice with open-awareness surrender.</p>
+              <a href="#" class="media-card-link" onclick="playVideo('a1f9e9HqP6I')">
+                Watch Video
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- MEDIA ITEM 6 -->
+          <div class="media-card" data-type="appearances">
+            <div class="media-thumbnail-wrap" onclick="playVideo('w9zF6R62k4Y')">
+              <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="media-card-content">
+              <div class="media-card-meta">
+                <span class="media-card-type">Dialogue</span>
+                <span>1h 05m</span>
+              </div>
+              <h3 class="media-card-title">The Super Position Perception</h3>
+              <p class="media-card-desc">Roger joins Gary L Haskins on The Conscious Perspective to outline the baseline shift into non-dual perception and its daily integration.</p>
+              <a href="#" class="media-card-link" onclick="playVideo('w9zF6R62k4Y')">
+                Watch Dialogue
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT VIEW ==================== -->
+      <section class="view" id="view-contact">
+        <div class="section-title-wrap">
+          <h1 class="section-title">Initiate Contact</h1>
+          <p class="section-subtitle">Reach out for tutoring queries, research collaborations, or dialogue.</p>
+        </div>
+        
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2 class="contact-title">Let's Connect.</h2>
+            <p class="contact-desc">
+              If you have direct questions about advanced insight stages, Jhana training, or are interested 
+              in discussing research at the intersection of phenomenology and cognitive science, write me a line here.
+            </p>
+            
+            <div class="contact-channels">
+              <div class="channel-item">
+                <svg class="channel-icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <div class="channel-detail">
+                  <h4>Direct Email</h4>
+                  <a href="mailto:roger.thisdell@gmail.com">roger.thisdell@gmail.com</a>
+                </div>
+              </div>
+              
+              <div class="channel-item">
+                <svg class="channel-icon" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                <div class="channel-detail">
+                  <h4>Twitter / X</h4>
+                  <a href="https://twitter.com/RogerThisdell" target="_blank">@RogerThisdell</a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="social-links-wrap">
+              <button class="social-btn" onclick="window.open('https://www.youtube.com/channel/UCVkkomQghtRsKLe2qZDzkyw', '_blank')">
+                <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+              </button>
+              <button class="social-btn" onclick="window.open('https://www.instagram.com/roger.thisdell/', '_blank')">
+                <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </button>
+              <button class="social-btn" onclick="window.open('https://www.facebook.com/profile.php?id=100069819468309', '_blank')">
+                <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+              </button>
+            </div>
+          </div>
+          
+          <div class="contact-card">
+            <form id="contact-form" onsubmit="handleContactSubmit(event)">
+              <div class="form-group">
+                <label class="form-label" for="form-name">Name</label>
+                <input type="text" id="form-name" class="form-input" required placeholder="Your name">
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="form-email">Email Address</label>
+                <input type="email" id="form-email" class="form-input" required placeholder="you@example.com">
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="form-med-history">Briefly Describe Your Practice & Goals</label>
+                <textarea id="form-med-history" class="form-textarea" required placeholder="What maps do you use? What is your current focus?"></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary form-submit-btn">Send Message</button>
+            </form>
+            <div id="contact-success" class="form-success-message">
+              Thank you. Your message has been sent successfully. Roger will review it soon.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ PANEL -->
+        <div style="margin-top: 80px; border-top: 1px solid var(--border-color); padding-top: 60px;">
+          <h2 style="text-align: center; font-size: 2rem; margin-bottom: 40px;">Frequently Asked Questions</h2>
+          <div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px;">
+            <div>
+              <h4 style="font-size: 1.15rem; font-family: var(--font-sans); font-weight: 600; margin-bottom: 8px;">What does 'MCTB 4th Path' mean?</h4>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">The 'Mastering the Core Teachings of the Buddha' (MCTB) framework provides a detailed phenomenological mapping of Theravadan awakening stages. 4th Path refers to the complete, permanent dissolution of the background sense of an epistemic agent, centers, and boundaries.</p>
+            </div>
+            <div>
+              <h4 style="font-size: 1.15rem; font-family: var(--font-sans); font-weight: 600; margin-bottom: 8px;">Do you work with beginners?</h4>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Yes, provided you are willing to engage with the practice with dedication and a critical mind. I teach methods to develop concentration (Samadhi) and precision noting that benefit all stages of practice.</p>
+            </div>
+            <div>
+              <h4 style="font-size: 1.15rem; font-family: var(--font-sans); font-weight: 600; margin-bottom: 8px;">How do sliding scales work?</h4>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">In accordance with traditional Buddhist principles of generosity (Dana) and minimized suffering, I offer sliding scale rates. Choose an amount between £40 and £80 per session that fits your monthly budget. Free slots are reserved for those in financial hardship.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SUPPORT VIEW ==================== -->
+      <section class="view" id="view-support">
+        <div class="support-container">
+          <div class="support-intro">
+            <h1 class="section-title">Support & Dana</h1>
+            <p class="section-subtitle">Generosity-based support to sustain open educational resources and cognitive research.</p>
+          </div>
+          
+          <div class="dana-card">
+            <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 32px; font-size: 1.05rem;">
+              "Dana" is the traditional Pali word for generosity. In the Buddhist tradition, teachings are given freely 
+              as they are considered priceless. Supporting my work enables me to produce articles, maintain open-source meditation tools, 
+              collaborate on neuroscience projects with the Qualia Research Institute, and offer subsidized tutoring for those in need.
+            </p>
+            
+            <form onsubmit="handleDanaSubmit(event)">
+              <div class="form-group">
+                <label class="form-label" style="text-align: center; margin-bottom: 12px;">Choose Support Amount</label>
+                <div class="dana-presets">
+                  <button type="button" class="dana-preset-btn" onclick="selectPresetDana(15)">£15</button>
+                  <button type="button" class="dana-preset-btn active" onclick="selectPresetDana(30)">£30</button>
+                  <button type="button" class="dana-preset-btn" onclick="selectPresetDana(50)">£50</button>
+                  <button type="button" class="dana-preset-btn" onclick="selectPresetDana(100)">£100</button>
+                </div>
+              </div>
+              
+              <div class="dana-custom-input-wrap">
+                <span class="currency-symbol">£</span>
+                <input type="number" id="dana-amount" class="dana-custom-input" min="1" value="30" oninput="clearDanaPresets()">
+              </div>
+              
+              <button type="submit" class="btn btn-primary dana-submit-btn">Send Support Donation</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ARTICLE READER FULL SCREEN OVERLAY -->
+    <div class="article-reader" id="article-reader">
+      <div class="reader-header">
+        <button class="reader-back-btn" onclick="closeArticleReader()">
+          <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          Back to Essays
+        </button>
+        
+        <div class="reader-settings-panel">
+          <button class="reader-settings-btn" id="reader-settings-toggle">
+            Aa
+            <svg style="width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          
+          <div class="reader-settings-dropdown" id="reader-settings-dropdown">
+            <div class="dropdown-section">
+              <span class="dropdown-label">Text Size</span>
+              <div class="font-size-controls">
+                <button class="font-size-btn" onclick="adjustFontSize(-1)">A-</button>
+                <button class="font-size-btn" onclick="adjustFontSize(1)">A+</button>
+              </div>
+            </div>
+            
+            <div class="dropdown-section">
+              <span class="dropdown-label">Reading Mode</span>
+              <div class="reader-theme-swatches">
+                <div class="theme-swatch theme-swatch-cream active" onclick="setReaderTheme('cream')">Cream</div>
+                <div class="theme-swatch theme-swatch-dark" onclick="setReaderTheme('dark')">Dark</div>
+                <div class="theme-swatch theme-swatch-sepia" onclick="setReaderTheme('sepia')">Sepia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="reader-scroll-container">
+        <div class="reader-content-wrap">
+          <div class="reader-meta">
+            <span class="reader-category" id="reader-cat">INSIGHT</span>
+            <span id="reader-time">8 min read</span>
+          </div>
+          <h1 class="reader-title" id="reader-title-header">Title</h1>
+          <div class="reader-body" id="reader-content-body">
+            <!-- Article body loaded dynamically -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESPONSIVE VIDEO PLAYER OVERLAY -->
+    <div class="video-overlay" id="video-overlay">
+      <div class="video-container">
+        <button class="video-close-btn" onclick="closeVideo()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          Close
+        </button>
+        <iframe id="video-iframe" src="" allowfullscreen allow="autoplay"></iframe>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3 class="footer-brand-title">Roger Thisdell</h3>
+          <p class="footer-brand-desc">
+            Bridging academic philosophy, rigorous phenomenology, and direct meditative insight to alleviate suffering and map the conscious landscape.
+          </p>
+        </div>
+        
+        <div class="footer-navs">
+          <div class="footer-nav-col">
+            <span class="footer-nav-title">Navigation</span>
+            <ul class="footer-nav-links">
+              <li><span class="footer-nav-link" onclick="navigateTo('home')">Home</span></li>
+              <li><span class="footer-nav-link" onclick="navigateTo('about')">About</span></li>
+              <li><span class="footer-nav-link" onclick="navigateTo('tutoring')">Tutoring</span></li>
+              <li><span class="footer-nav-link" onclick="navigateTo('meditations')">Meditations</span></li>
+            </ul>
+          </div>
+          
+          <div class="footer-nav-col">
+            <span class="footer-nav-title">Inquiry</span>
+            <ul class="footer-nav-links">
+              <li><span class="footer-nav-link" onclick="navigateTo('articles')">Written Essays</span></li>
+              <li><span class="footer-nav-link" onclick="navigateTo('media')">Videos & Talks</span></li>
+              <li><span class="footer-nav-link" onclick="navigateTo('contact')">Book Introductory Call</span></li>
+              <li><span class="footer-nav-link" onclick="navigateTo('support')">Dana Support</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <span>&copy; 2026 Roger Thisdell. All rights reserved.</span>
+        
+        <div class="footer-socials">
+          <a class="footer-social-link" href="https://twitter.com/RogerThisdell" target="_blank" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+          <a class="footer-social-link" href="https://www.youtube.com/channel/UCVkkomQghtRsKLe2qZDzkyw" target="_blank" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+          </a>
+          <a class="footer-social-link" href="https://www.patreon.com/rogerthis" target="_blank" aria-label="Patreon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="articles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
